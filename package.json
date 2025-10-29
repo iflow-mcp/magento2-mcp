@@ -1,8 +1,11 @@
 {
-  "name": "mcp-magento2",
+  "name": "@iflow-mcp/magento2-mcp",
   "version": "1.0.0",
   "description": "",
   "main": "claude-magento-client.js",
+  "bin": {
+    "magento2-mcp": "./mcp-server.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
